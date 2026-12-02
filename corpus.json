@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/avellaneda/acts",
+ "path": "argentina/buenos-aires/avellaneda/acts",
+ "acts": 140,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Avellaneda (SIBOM)",
+ "name": "Avellaneda",
+ "code": "AR-B-AVELLANEDA",
+ "language": "es",
+ "coverage": "140 acts, 140 dated versions from 2018-01-04 to 2026-09-11; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-01-04",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Avellaneda (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
